@@ -10,3 +10,6 @@ Not everyone in the LINCC project has a PhD in astronomy, so this is a collectio
   * h/t Neven
 * Photometric redshift terminology
   * [PDF](https://github.com/lincc-frameworks/docs/blob/main/pdfs/LSSTDESC-PZWGOnboarding-101022-1334-18756.pdf)
+* An Introduction to the Rubin Observatory: Systems, Jargon, and Acronyms
+  * [YouTube video](https://youtu.be/gG6rNGvmUBQ) by LSST Observatory
+  * Specifically the DMS terminology overview at [28:43](https://youtu.be/gG6rNGvmUBQ?t=1723) - goes over DIA, calexp, coadd, tract, forcedsource, etc.
