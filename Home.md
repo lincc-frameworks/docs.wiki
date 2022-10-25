@@ -2,4 +2,10 @@
 
 LINCC-Frameworks is a very special collaboration of research scientists, software engineers, and faculty. We aim to support science for the Vera C. Rubin Observatory's Legacy Survey of Space and Time (LSST) through solid software practice and scalable infrastructure.
 
-Check out [other projects we contribute to](Contributions).
+The team is currently focusing on a few primary project areas: 
+* Scalable catalog cross-matching
+* Flexible framework for robust analysis of time series data at LSST scale
+* Generalizing photo-z algorithms and frameworks
+* Scaling moving object algorithms to Rubin data volumes
+* Infrastructure
+This work includes a blend of projects driven directly by the LINCC team and [ongoing projects to which we contribute](Contributions).
