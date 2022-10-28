@@ -8,13 +8,17 @@
 
 **Issue Tracker:** [https://github.com/dirac-institute/kbmod/issues](https://github.com/dirac-institute/kbmod/issues)
 
-**Contributing LINCC Frameworks Team Members:** Jeremy Kubica, Max West
+**Software Documentation:** To be added.
 
-**Internal Team Wiki:** To be added
+**Contributing LINCC Frameworks Team Members:** Andy Connolly, Mario Juric, Jeremy Kubica, Max West (in collaboration with broader kbmod team).
+
+**Internal Team Wiki:** To be added.
 
 ***
 
 **Current / Recent Efforts:**
+
+The team's current efforts are primarily focused on enabling a v1.0 release of the kbmod software. This includes a range of code and project health improvements, addition of comprehensive testing, several new features, and the acceleration of the software. Specific efforts include:
 
 * Code productionization, testing, and health - Improve the overall code health and productionization of the kbmod software.
 
@@ -24,8 +28,7 @@
 
 * Cross-CCD tracking (new feature) - Allow the discover of images whose trajectories span multiple CCDs.
 
-* [Spatially and temporally varying PSFs](https://github.com/dirac-institute/kbmod/issues/48) (new feature) - Support the loading and usage of spatial and 
-
+* [Spatially and temporally varying PSFs](https://github.com/dirac-institute/kbmod/issues/48) (new feature) - Support the loading and usage of different PSFs for different times and CCDs.
 
 ***
 
