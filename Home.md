@@ -1,6 +1,6 @@
 # Welcome to the LINCC-Frameworks wiki!
 
-LINCC-Frameworks is a very special collaboration of research scientists, software engineers, and faculty. We aim to support science for the Vera C. Rubin Observatory's Legacy Survey of Space and Time (LSST) through solid software practice and scalable infrastructure.
+LINCC-Frameworks is a very special collaboration of research scientists, software engineers, and faculty. We aim to support science for the Vera C. Rubin Observatory's Legacy Survey of Space and Time (LSST) through solid software practice and scalable infrastructure. You can learn more about the [team members here](https://www.lsstcorporation.org/lincc/frameworks/team) or watch an [introduction to the team's mission and current efforts here](https://www.youtube.com/watch?v=Apls6oG2Qv0).
 
 The team is currently focusing on a few primary project areas: 
 
