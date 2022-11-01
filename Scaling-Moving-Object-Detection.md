@@ -10,7 +10,7 @@
 
 **Software Documentation:** To be added.
 
-**Contributing LINCC Frameworks Team Members:** Andy Connolly, Mario Juric, Jeremy Kubica, Max West (in collaboration with broader kbmod team and community).
+**Team Members:** Dino Bektešević, Pedro Bernardinelli, Andy Connolly, Mario Juric, Bryce Kalmbach, Jeremy Kubica, Hayden Smotherman, Max West, Peter Whidden (in collaboration with broader kbmod team and community).
 
 **Internal Team Wiki:** To be added.
 
