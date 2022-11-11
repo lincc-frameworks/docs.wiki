@@ -10,6 +10,7 @@ The team is currently focusing on a few primary project areas:
 * Flexible framework for robust analysis of time series data at LSST scale
 * [A community-wide photo-z framework](https://github.com/lincc-frameworks/docs/wiki/A-community-wide-photo-z-framework)
 * [Scaling moving object algorithms to Rubin data volumes](https://github.com/lincc-frameworks/docs/wiki/Scaling-Moving-Object-Detection)
+* [DESC FASTDB](https://github.com/lincc-frameworks/docs/wiki/FASTDB)
 * Infrastructure
 
 This work includes a blend of projects driven directly by the LINCC team and [ongoing projects to which we contribute](Contributions).
