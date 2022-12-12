@@ -1,5 +1,3 @@
-# Design and Code Review Policy
-
 ## Introduction
 This document lays out the basic philosophy and steps behind the LINCC-Frameworks design review and code review processes.
 
