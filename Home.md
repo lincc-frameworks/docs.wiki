@@ -15,4 +15,4 @@ The team is currently focusing on a few primary project areas:
 
 This work includes a blend of projects driven directly by the LINCC team and [ongoing projects to which we contribute](Contributions).
 
-For information on the (LINCC-Frameworks development process)[https://github.com/lincc-frameworks/docs/wiki/LINCC-Frameworks-Development-Process] see the linked wiki page and associated documents. 
+For information on the [LINCC-Frameworks development process](https://github.com/lincc-frameworks/docs/wiki/LINCC-Frameworks-Development-Process) see the linked wiki page and associated documents. 
