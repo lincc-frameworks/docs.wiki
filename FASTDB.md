@@ -1,5 +1,3 @@
-# Scaling Moving Object Detection
-
 **Overview:** The LINCC-Frameworks team is helping enable time-domain science in DESC (dark energy science collaboration), through development of a database of transient time series data from LSST.
 
 ***
