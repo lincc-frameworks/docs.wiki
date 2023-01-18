@@ -2,7 +2,8 @@ We lend our support to many existing libraries and platforms. Below is a list of
 
 * [Astronomy Data Commons](https://github.com/astronomy-commons)
   * [HiPSCat](https://github.com/astronomy-commons/hipscat)
-  * LSDB (coming soon!)
+  * [HiPSCat import tool](https://github.com/astronomy-commons/hipscat-import)
+  * [LSDB](https://github.com/astronomy-commons/lsdb)
 * [dirac-institute](https://github.com/dirac-institute)
   * [kbmod](https://github.com/dirac-institute/kbmod) (Moving-object-detection)
 * [LSSTDESC](https://github.com/LSSTDESC)
