@@ -10,7 +10,7 @@ As initial effort we are developing libraries and codes that enable efficient qu
 * lsstseries [https://github.com/lincc-frameworks/lsstseries](https://github.com/lincc-frameworks/lsstseries)
 * Astropy - multiband periodogram [https://github.com/astropy/astropy/pull/14016p](https://github.com/astropy/astropy/pull/14016)
 
-**Issue Tracker:** Using _GitHub Issues_ for issue tracking.
+**Issue Tracker:** Using [GitHub Issues](https://github.com/lincc-frameworks/lsstseries/issues) for issue tracking.
 
 **Team Members:** Doug Branton, Carl Christofferson, Neven Caplar
 
