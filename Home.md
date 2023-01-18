@@ -6,7 +6,7 @@ This wiki provides technical information, links, and resources for the teams ong
 
 The team is currently focusing on a few primary project areas: 
 
-* [Scalable catalog cross-matching](https://github.com/lincc-frameworks/docs/wiki/Catalog-Cross-Matching)
+* [Scalable catalog cross-matching](https://github.com/lincc-frameworks/docs/wiki/LSDB)
 * [Flexible framework for robust analysis of time series data at LSST scale](https://github.com/lincc-frameworks/docs/wiki/Time-series-data-at-LSST-scale)
 * [A community-wide photo-z framework](https://github.com/lincc-frameworks/docs/wiki/A-community-wide-photo-z-framework)
 * [Scaling moving object algorithms to Rubin data volumes](https://github.com/lincc-frameworks/docs/wiki/Scaling-Moving-Object-Detection)
