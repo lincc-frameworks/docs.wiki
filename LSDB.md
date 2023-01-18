@@ -14,7 +14,7 @@
 * Prototype [LSD2](https://github.com/astronomy-commons/lsd2)
 * HiPSCat shared libraries ([hipscat](https://github.com/astronomy-commons/hipscat))
 * HiPSCat command line tools ([hipscat-import](https://github.com/astronomy-commons/hipscat-import))
-* [Coming soon!] LSDB dask reference implementation
+* LSDB dask reference implementation ([lsdb](https://github.com/astronomy-commons/lsdb))
 
 **Issue Tracker:** [https://github.com/astronomy-commons/lsd2/issues](https://github.com/astronomy-commons/lsd2/issues)
 
