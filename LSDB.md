@@ -8,6 +8,8 @@
 
 **Overview:** The LINCC-Frameworks team is helping enable scalable cross-matching of large survey catalog data.
 
+**Working Group:** hipscat-wg@googlegroups.com https://groups.google.com/g/hipscat-wg
+
 ***
 
 **Code Repositories:** 
@@ -33,6 +35,8 @@
   * HiPSCat format prototype
   * Converted gaia into HiPSCat format
   * Prototyped cross matching with dask dataframes
+
+To keep up to date on the effort, request membership in the working group: https://groups.google.com/g/hipscat-wg
 
 ***
 
