@@ -4,7 +4,8 @@
 **HiPSCat** - Hierarchical Partitioned Survey Catalog - Storage for scalable catalog cross-matching
 
 > HiPSCat is a directory structure and metadata for spatially arranging large catalog survey data.
-> This is motivated by a desire to perform spatial cross-matching between surveys at large scale. 
+> This was originally motivated by a desire to perform spatial cross-matching between surveys at large scale, but
+> is applicable to a range of spatial analysis and algorithms.
 >
 > We use healpix pixels at various orders to divide the sky into partitions, where each partition 
 > will have roughly the same number of *objects*, instead of dividing into equal *area*. 
