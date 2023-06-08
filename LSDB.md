@@ -22,8 +22,9 @@
 >
 > This provides a reference implementation of scaled cross-matching using the HiPSCat structure. 
 > In addition, we intend to support analysis and filtering on survey data, both before and after cross-matching.
-
+>
 > What LSDB is **NOT**
+>
 > This is NOT a full relational database, and focuses instead on spatial operations and
 > full-survey analytics. At this time, we do not support updates of survey data. 
 > We do not provide heavy optimization for non-spatial queries and filtering.
