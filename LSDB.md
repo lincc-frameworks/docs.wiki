@@ -54,7 +54,7 @@ In addition, we've implemented a hipscat-import tool which reads survey data fro
 
 **Current / Recent Efforts:**
 
-* v0.1 alpha (mid-July 2024)
+* v0.1 alpha (mid-July 2023)
   * hipscat-import
     * Map-reduce-based pipeline for creating basic file structure creation from original survey format (e.g. take a few large CSVs and convert them into 
 structured parquet with root-level metadata)
