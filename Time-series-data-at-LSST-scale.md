@@ -7,7 +7,7 @@ As initial effort we are developing libraries and codes that enable efficient qu
 ***
 
 **Code Repository:**
-* lsstseries [https://github.com/lincc-frameworks/lsstseries](https://github.com/lincc-frameworks/lsstseries)
+* TAPE [https://github.com/lincc-frameworks/tape](https://github.com/lincc-frameworks/tape)
 * Astropy - multiband periodogram [https://github.com/astropy/astropy/pull/14016p](https://github.com/astropy/astropy/pull/14016)
 
 **Issue Tracker:** Using [GitHub Issues](https://github.com/lincc-frameworks/lsstseries/issues) for issue tracking.
