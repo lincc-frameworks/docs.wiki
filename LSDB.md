@@ -31,7 +31,9 @@
 
 **Status:** Active development
 
-**Working Group:** hipscat-wg@googlegroups.com https://groups.google.com/g/hipscat-wg
+**Working Group:** 
+- Design doc access through: hipscat-wg@googlegroups.com https://groups.google.com/g/hipscat-wg
+- Github maintenance through: https://github.com/orgs/astronomy-commons/teams/hipscat-friends
 
 ***
 
@@ -45,7 +47,7 @@ The LSDB library depends on the HiPSCat library for reading catalog metadata.
 
 In addition, we've implemented a hipscat-import tool which reads survey data from a variety of existing formats, and writes them in HiPSCat format. ([hipscat-import](https://github.com/astronomy-commons/hipscat-import))
 
-**Issue Tracker:** [https://github.com/astronomy-commons/lsd2/issues](https://github.com/astronomy-commons/lsd2/issues)
+**Issue Tracker:** [Joined issue search](https://github.com/issues?q=is%3Aopen+is%3Aissue+archived%3Afalse+repo%3Aastronomy-commons%2Fhipscat+repo%3Aastronomy-commons%2Fhipscat-import+repo%3Aastronomy-commons%2Flsdb)
 
 **Contributing LINCC Frameworks Team Members:** Melissa DeLucchi, Mario Juric, Max West, Sam Wyatt, Sean McGuire
 
@@ -53,6 +55,17 @@ In addition, we've implemented a hipscat-import tool which reads survey data fro
 ## Plans
 
 **Current / Recent Efforts:**
+
+2023 Q4 goals
+
+* hipscat/hipscat-import documentation beta testing
+* timedomain MVP (joint effort with LINCC Frameworks TAPE)
+* margin productionization
+* hipscat (data) feature freeze
+* ADASS 23: hipscat/LSDB tutorial; get more feedback from IVOA
+* LSDB v0.1 for alpha testing
+
+**Past Milestones**
 
 * v0.1 alpha (mid-July 2023)
   * hipscat-import
@@ -66,9 +79,6 @@ structured parquet with root-level metadata)
   * LSDB
     * This is NOT scheduled to have a public release at this time.
   * Based on feedback from alpha users, we will revisit our features and priorities for a v0.2 alpha round.
-
-**Past Milestones**
-
 * Q1 2023
   * HiPSCat Library MVP (minimum viable product)
   * LSDB MVP
