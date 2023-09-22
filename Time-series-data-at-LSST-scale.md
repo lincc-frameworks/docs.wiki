@@ -12,7 +12,4 @@ As initial effort we are developing libraries and codes that enable efficient qu
 
 **Issue Tracker:** Using [GitHub Issues](https://github.com/lincc-frameworks/lsstseries/issues) for issue tracking.
 
-**Team Members:** Doug Branton, Carl Christofferson, Neven Caplar
-
-
-
+**Team Members:** Doug Branton, Neven Caplar, Wilson Beebe
