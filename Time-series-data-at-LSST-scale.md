@@ -12,6 +12,6 @@ In short term we are working on two main goals of the project:
 **Code Repository:**
 * TAPE [https://github.com/lincc-frameworks/tape](https://github.com/lincc-frameworks/tape)
 
-**Issue Tracker:** Using [GitHub Issues](https://github.com/lincc-frameworks/lsstseries/issues) for issue tracking.
+**Issue Tracker:** Using [GitHub Issues](https://github.com/lincc-frameworks/tape/issues) for issue tracking.
 
-**Team Members:** Doug Branton, Neven Caplar, Wilson Beebe
+**Team Members:** Wilson Beebe, Doug Branton, Neven Caplar, Mi Dai, Konstantin Malanchev
