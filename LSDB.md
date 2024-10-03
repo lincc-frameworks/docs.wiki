@@ -1,9 +1,10 @@
 # LSDB - Large Survey Database
 
 ## Definitions
-**HiPSCat** - Hierarchical Partitioned Survey Catalog - Storage for scalable catalog cross-matching
 
-> HiPSCat is a directory structure and metadata for spatially arranging large catalog survey data.
+**HATS** - Hierarchical Adaptive Tiling Scheme
+
+> HATS is a directory structure and metadata for spatially arranging large catalog survey data.
 > This was originally motivated by a desire to perform spatial cross-matching between surveys at large scale, but
 > is applicable to a range of spatial analysis and algorithms.
 >
@@ -13,14 +14,16 @@
 > of parallel operations on each partition.
 > 
 > We use parquet as the underlying storage format, as it provides efficient storage and retrieval of tabular data.
+> 
+> NB: This was previously named **HiPSCat** - Hierarchical Partitioned Survey Catalog - Storage for scalable catalog cross-matching
 
 **LSDB** - Large Survey Database - A framework for scalable spatial analysis
 
-> LSDB is an analytics framework, built on top of the HiPSCat format. 
-> It is a python library that can read and interpret HiPSCat-formatted catalogs and perform 
+> LSDB is an analytics framework, built on top of the HATS format. 
+> It is a python library that can read and interpret HATS-formatted catalogs and perform 
 > parallel operations on the underlying partitioned data.
 >
-> This provides a reference implementation of scaled cross-matching using the HiPSCat structure. 
+> This provides a reference implementation of scaled cross-matching using the HATS structure. 
 > In addition, we intend to support analysis and filtering on survey data, both before and after cross-matching.
 >
 > What LSDB is **NOT**
@@ -39,17 +42,17 @@
 
 ## Code Repositories:
 
-We've implemented a HiPSCat library in python, to read and interpret metadata about catalogs (but not interact with the partitioned parquet files). ([hipscat](https://github.com/astronomy-commons/hipscat))
+We've implemented a HATS library in python, to read and interpret metadata about catalogs (but not interact with the partitioned parquet files). ([hipscat](https://github.com/astronomy-commons/hipscat))
 
 We've implemented LSDB in python, using dask as the supporting parallelization framework. ([lsdb](https://github.com/astronomy-commons/lsdb))
 
-The LSDB library depends on the HiPSCat library for reading catalog metadata.
+The LSDB library depends on the HATS library for reading catalog metadata.
 
-In addition, we've implemented a hipscat-import tool which reads survey data from a variety of existing formats, and writes them in HiPSCat format. ([hipscat-import](https://github.com/astronomy-commons/hipscat-import))
+In addition, we've implemented a hats-import tool which reads survey data from a variety of existing formats, and writes them in HATS format. ([hats-import](https://github.com/astronomy-commons/hipscat-import))
 
-**Issue Tracker:** [Joined issue search](https://github.com/issues?q=is%3Aopen+is%3Aissue+archived%3Afalse+repo%3Aastronomy-commons%2Fhipscat+repo%3Aastronomy-commons%2Fhipscat-import+repo%3Aastronomy-commons%2Flsdb)
+**Issue Tracker:** [Joined issue search](hhttps://github.com/orgs/astronomy-commons/projects/7/views/1)
 
-**Contributing LINCC Frameworks Team Members:** Melissa DeLucchi, Mario Juric, Max West, Sam Wyatt, Sean McGuire
+**Contributing LINCC Frameworks Team Members:** Melissa DeLucchi, Mario Juric, Max West, Sam Wyatt, Sean McGuire, Sandro Campos, Konstantin Malanchev
 
 ***
 ## Plans
