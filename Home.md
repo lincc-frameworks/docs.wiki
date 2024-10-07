@@ -12,7 +12,7 @@ The team is currently focusing on a few primary project areas:
 * Robust analysis of time series data at LSST scale: [nested-pandas](https://github.com/lincc-frameworks/nested-pandas), [nested-dask](https://github.com/lincc-frameworks/nested-dask), and [LSDB](https://github.com/lincc-frameworks/docs/wiki/LSDB)
 
 Some previous engineering projects include:
-* [TAPE](https://github.com/lincc-frameworks/docs/wiki/Time-series-data-at-LSST-scale)
+* [TAPE](https://github.com/lincc-frameworks/docs/wiki/Time-series-data-at-LSST-scale) - Replaced by the integration of nested-pandas and nested-dask into LSDB.
 
 We're also engaging broadly with the astro community in some ways:
 
