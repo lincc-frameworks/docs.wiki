@@ -20,5 +20,6 @@ We're also engaging broadly with the astro community in some ways:
 * [LINCC Tech Talks](https://ls.st/lincc-talks)
 * [Python Project Template](https://github.com/lincc-frameworks/python-project-template) ([documentation](https://lincc-ppt.readthedocs.io/))
 * [Community projects to which we contribute](https://github.com/lincc-frameworks/docs/wiki/Contributions).
+* Hosting drop-in office hours (https://github.com/lincc-frameworks/docs/wiki/office-hours)
 
 For information on the [LINCC-Frameworks development process](https://github.com/lincc-frameworks/docs/wiki/LINCC-Frameworks-Development-Process) see the linked wiki page and associated documents. 
